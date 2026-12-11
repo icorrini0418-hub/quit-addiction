@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4faf7">
+  <meta name="description" content="癮退散，陪你一步一步戒菸、戒酒、戒毒，建立更健康的生活。">
+  <title>癮退散 Quit Addiction</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard" aria-label="癮退散首頁">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span><strong>癮退散</strong><small>QUIT ADDICTION</small></span>
+      </a>
+      <div class="side-label">你的健康旅程</div>
+      <nav class="side-nav" id="sideNav" aria-label="主要導覽"></nav>
+      <div class="sidebar-bottom">
+        <div class="support-mini">
+          <div class="support-mini-icon">♡</div>
+          <p>每一步都值得肯定。<br><strong>你不是一個人。</strong></p>
+        </div>
+        <button class="profile-button" data-page="settings">
+          <span class="avatar" id="sideAvatar">安</span>
+          <span class="profile-copy"><strong id="sideName">我的旅程</strong><small>個人設定</small></span>
+          <span class="profile-arrow">›</span>
+        </button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="開啟導覽">☰</button>
+        <div class="breadcrumb"><span>我的空間</span><span class="crumb-dot">/</span><strong id="pageCrumb">首頁</strong></div>
+        <div class="topbar-right">
+          <span class="today-label" id="topDate"></span>
+          <span class="top-avatar" id="topAvatar">安</span>
+        </div>
+      </header>
+      <div class="page-wrap" id="pageContent" tabindex="-1"></div>
+      <footer class="footer">癮退散 Quit Addiction <span>・</span> 為每一個重新開始的你加油</footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalRoot" hidden></div>
+</body>
+</html>
